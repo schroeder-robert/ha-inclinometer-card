@@ -9,7 +9,7 @@
  * entity_y: sensor.mpu_6050_tilt_y   # pitch (front/rear)
  */
 
-const VERSION = '0.1.0'
+const VERSION = '1.0.0'
 
 const DEFAULTS = {
   views: ['front', 'rear', 'side'],
